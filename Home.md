@@ -39,14 +39,21 @@ The tutorial consists of 10 "subtutorials", enumerated from tutorial1 to tutoria
 
 1. download playful executable from playful.is.tuebingen.mpg.de.
 2. make the downloaded file executable (in a terminal: 'chmod +x ./playful') 
-3. the executable does not need installation. Put this file anywhere in the path.
-   ( to update the $PATH environment variable, see https://askubuntu.com/questions/60218/how-to-add-a-directory-to-the-path
-                                or https://help.ubuntu.com/community/EnvironmentVariables#Persistent_environment_variables 
-     in short: add the following line in ~/.bashrc file:
-     export PATH=${PATH}:path to the directory which contains the playful executable
-   and start a new terminal. You can check if things work by typing "playful" in this new terminal )   
+3. the executable does not need installation. Update the $PATH to include the executable (see below).  
 4. in a terminal: go to any of the tutorial folder (e.g.: 'cd <>/playful_tutorial/tutorial8')
 5. in the terminal: run the executable passing "execute" as parameter ('playful execute'). Press 'q' to exit
+
+## To update the $PATH 
+
+Add the following line in ~/.bashrc:
+
+`export PATH=${PATH}:path to the directory which contains the playful executable`
+
+Start a new terminal. You can check if things work by typing "playful" in this new terminal )  
+
+More information:
+* https://askubuntu.com/questions/60218/how-to-add-a-directory-to-the-path
+* https://help.ubuntu.com/community/EnvironmentVariables#Persistent_environment_variables 
 
 # how to go through all tutorials
 
@@ -59,12 +66,12 @@ The tutorial consists of 10 "subtutorials", enumerated from tutorial1 to tutoria
 * Visit the tutorial wiki pages, they will display code and information
 * On your machine, run the playful executable for each tutorial, as explained in the section above 
 
-# what is needed for the Playful executable to run ?
+# requirements
 
 * Ubuntu
 * Any (relatively) recent Python 2.7 should be installed as default Python interpreter. (Python 3 will not work) (this is default on any version of ubuntu)
 
-# things not working ? anything unclear ? more questions ?
+# things not working ? 
 
 contact playful-support@tuebingen.mpg.de
 
