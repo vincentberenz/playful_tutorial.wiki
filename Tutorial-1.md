@@ -14,17 +14,17 @@ downloaded and is in the $PATH.
 
 ## running the executable
 
-to see list of files that will be read by the executable, run _from the tutorial1 folder_, in a terminal:
+* to see list of files that will be read by the executable, run _from the tutorial1 folder_, in a terminal:
 
 `playful trail`
 
-to see the code and information related of the word "display", run:
+* to see the code and information related of the word "display", run:
 
 `playful word display`
 
 (useful when you read a playful script and would like to know the meaning/location of the vocabulary it uses)
 
-to execute the playful program (press 'q' to exit):
+* to execute the playful program (press 'q' to exit):
 
 `playful execute`
 
