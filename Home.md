@@ -57,6 +57,7 @@ More information on the $PATH:
 
 * Ubuntu
 * Any (relatively) recent Python 2.7 should be installed as default Python interpreter. (Python 3 will not work) (this is default on any version of ubuntu)
+* A fair knowledge of Python and Ubuntu
 
 # Things not working ? 
 
