@@ -10,7 +10,7 @@ downloaded and is in the $PATH.
 
 ## running the executable
 
-* to see list of files that will be read by the executable, run _from the tutorial1 folder_, in a terminal:
+* to see list of files that will be read by the executable, run **from the tutorial1 folder**, in a terminal:
 
 `playful trail`
 
