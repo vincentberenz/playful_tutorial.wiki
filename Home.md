@@ -3,25 +3,31 @@
 
 Playful is a scripting language for complex runtime orchestration of Python API.
 It is meant for professional roboticists who want to acquire the skill to develop 
-reactive complex behaviors. It supports:
+reactive complex behaviors.
+
+On one hand, it is simple. It is a 5 keywords scripting language.
+On the other hand, it is powerful. It supports:
 
 * encoding of applications in dynamic behavior trees
 * mixing of logics (conditional, prioritized and state machine)
 * dynamic runtime restructure of the tree and online setup of sensory motor couplings
 * encoding of sensory information into discrete scheme systems.
 
-If anything in this tutorial is unclear, we are happy to get feedback on playful-support@tuebingen.mpg.de. 
+We are happy to get feedback on this tutorial via playful-support@tuebingen.mpg.de. 
 Merge requests for improvement of this tutorial are also welcomed.
 
 # How-to run one of the tutorial
 
+You need a machine installed with ubuntu (any version).
+
 The tutorial consists of 10 "subtutorials", enumerated from tutorial1 to tutorial10. To each corresponds a playful script that can be executed.
 
-1. download playful executable from playful.is.tuebingen.mpg.de.
+1. download playful executable from [playful.is.tuebingen.mpg.de](playful.is.tuebingen.mpg.de).
 2. make the downloaded file executable (in a terminal: 'chmod +x ./playful') 
-3. the executable does not need installation. Update the $PATH to include the executable (see below).  
-4. in a terminal: go to any of the tutorial folder (e.g.: 'cd <>/playful_tutorial/tutorial8')
-5. in the terminal: run the executable passing "execute" as parameter ('playful execute'). Press 'q' to exit
+3. the executable does not need installation. Update the $PATH to include the executable (see below). 
+4. clone this tutorial 
+5. in a terminal: go to any of the tutorial folder (e.g.: 'cd <>/playful_tutorial/tutorial8')
+6. in the terminal: run the executable passing "execute" as parameter ('playful execute'). Press 'q' to exit
 
 ## To update the $PATH 
 
@@ -38,7 +44,7 @@ Visit: playful.is.tuebingen.mpg.de | support: playful-support@tuebingen.mpg.de
 ```
 
 
-More information:
+More information on the $PATH:
 * https://askubuntu.com/questions/60218/how-to-add-a-directory-to-the-path
 * https://help.ubuntu.com/community/EnvironmentVariables#Persistent_environment_variables 
 
@@ -57,4 +63,3 @@ More information:
 contact playful-support@tuebingen.mpg.de
 
 
-**We hope Playful will be as useful to you as it has been useful to us :)**
