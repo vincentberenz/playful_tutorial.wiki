@@ -59,6 +59,10 @@ More information on the $PATH:
 * Any (relatively) recent Python 2.7 should be installed as default Python interpreter. (Python 3 will not work) (this is default on any version of ubuntu)
 * A fair knowledge of Python and Ubuntu
 
+# Looking for ROS integration ?
+
+Visit [https://github.com/vincentberenz/playful_turtlesim](https://github.com/vincentberenz/playful_turtlesim) for a concrete interfacing between Playful and ROS.
+
 # Things not working ? 
 
 contact playful-support@tuebingen.mpg.de
