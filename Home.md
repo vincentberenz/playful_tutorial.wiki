@@ -1,3 +1,6 @@
+![playful](http://playful.is.tuebingen.mpg.de/export/playful_logo.png)
+
+
 # What is Playful
 
 
