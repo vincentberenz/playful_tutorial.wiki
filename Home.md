@@ -18,15 +18,15 @@ Merge requests for improvement of this tutorial are also welcomed.
 
 # How-to run one of the tutorial
 
-You need a machine installed with ubuntu (any version).
+You need a machine installed with ubuntu 64 bits (any version).
 
-The tutorial consists of 10 "subtutorials", enumerated from tutorial1 to tutorial10. To each corresponds a playful script that can be executed.
+The tutorial consists of 10 "sub-tutorials", enumerated from tutorial1 to tutorial10. To each corresponds a playful script that can be executed.
 
 1. download playful executable from [playful.is.tuebingen.mpg.de](playful.is.tuebingen.mpg.de).
 2. make the downloaded file executable (in a terminal: 'chmod +x ./playful') 
 3. the executable does not need installation. Update the $PATH to include the executable (see below). 
-4. clone this tutorial 
-5. in a terminal: go to any of the tutorial folder (e.g.: 'cd <>/playful_tutorial/tutorial8')
+4. clone this tutorial. In this tutorial, we refer to the directory you clone the tutorial as <HOME>.
+5. in a terminal: go to any of the tutorial folder (e.g.: 'cd <HOME>/playful_tutorial/tutorial9')
 6. in the terminal: run the executable passing "execute" as parameter ('playful execute'). Press 'q' to exit
 
 ## To update the $PATH 
@@ -55,13 +55,17 @@ More information on the $PATH:
 
 # Requirements
 
-* Ubuntu
-* Any (relatively) recent Python 2.7 should be installed as default Python interpreter. (Python 3 will not work) (this is default on any version of ubuntu)
+* Ubuntu 64 bits <sub>(playful executable for other OS may be generated on demand)</sub>
+* Any (relatively) recent Python 2.7 should be installed as default Python interpreter. (Python 3 will not work) (this is default on any version of Ubuntu)
 * A fair knowledge of Python and Ubuntu
 
 # Looking for ROS integration ?
 
 Visit [https://github.com/vincentberenz/playful_turtlesim](https://github.com/vincentberenz/playful_turtlesim) for a concrete interfacing between Playful and ROS.
+
+# How to start
+
+We invite you to first try to run the tutorial9 (using the procedure described above) to get an idea where this tutorial goes. [tutorial 1](https://github.com/vincentberenz/playful_tutorial/wiki/01.-Tutorial-1)
 
 # Things not working ? 
 
