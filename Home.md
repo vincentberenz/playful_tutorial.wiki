@@ -72,6 +72,8 @@ Visit [https://github.com/vincentberenz/playful_turtlesim](https://github.com/vi
 
 We invite you to first try to run the tutorial9 (using the procedure described above) to get an idea where this tutorial goes. 
 
+![tutorial9](http://playful.is.tuebingen.mpg.de/export/playful_tutorial.png)
+
 You may then visit [tutorial 1](https://github.com/vincentberenz/playful_tutorial/wiki/01.-Tutorial-1)
 
 # Things not working ? 
