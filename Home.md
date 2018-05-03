@@ -19,6 +19,8 @@ On the other hand, it is powerful. It supports:
 We are happy to get feedback on this tutorial via playful-support@tuebingen.mpg.de. 
 Merge requests for improvement of this tutorial are also welcomed.
 
+![playful](http://playful.is.tuebingen.mpg.de/export/playful_english.png)
+
 # How-to run one of the tutorial
 
 You need a machine installed with ubuntu 64 bits (any version).
