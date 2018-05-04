@@ -30,8 +30,8 @@ The tutorial consists of 10 "sub-tutorials", enumerated from tutorial1 to tutori
 1. download playful executable from [playful.is.tuebingen.mpg.de](playful.is.tuebingen.mpg.de).
 2. make the downloaded file executable (in a terminal: 'chmod +x ./playful') 
 3. the executable does not need installation. Update the $PATH to include the executable (see below). 
-4. clone this tutorial. In this tutorial, we refer to the directory you clone the tutorial as <HOME>.
-5. in a terminal: go to any of the tutorial folder (e.g.: 'cd <HOME>/playful_tutorial/tutorial9')
+4. clone this tutorial. In this tutorial, we refer to the directory you clone the tutorial as \<HOME\>.
+5. in a terminal: go to any of the tutorial folder (e.g.: 'cd \<HOME\>/playful_tutorial/tutorials/tutorial9')
 6. in the terminal: run the executable passing "execute" as parameter ('playful execute'). Press 'q' to exit
 
 ## To update the $PATH 
