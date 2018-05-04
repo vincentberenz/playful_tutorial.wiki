@@ -27,7 +27,7 @@ You need a machine installed with ubuntu 64 bits (any version).
 
 The tutorial consists of 10 "sub-tutorials", enumerated from tutorial1 to tutorial10. To each corresponds a playful script that can be executed.
 
-1. download playful executable from [playful.is.tuebingen.mpg.de](playful.is.tuebingen.mpg.de).
+1. download playful executable from [playful.is.tuebingen.mpg.de](http://playful.is.tuebingen.mpg.de).
 2. make the downloaded file executable (in a terminal: 'chmod +x ./playful') 
 3. the executable does not need installation. Update the $PATH to include the executable (see below). 
 4. clone this tutorial. In this tutorial, we refer to the directory you clone the tutorial as \<HOME\>.
