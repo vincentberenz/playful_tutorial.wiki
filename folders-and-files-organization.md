@@ -15,13 +15,11 @@ py is a folder for python code. Any python file in this folder with name "*_play
 
 play is a folder for playful scripts. Any file with name ".play" will be parsed by the playful executable, and related playful nodes added to the vocabulary. For example, see the file interaction.play in [playful_tutorial/tutorial9/play](https://github.com/vincentberenz/playful_tutorial/tree/master/tutorial9/play)
 
-
-
-## explanations
+# executable
 
 ### when running 'playful trail':
 
-* the playful script walks up directories for as long it finds a "\_\_playful\_\_" file. In this tutorial, it goes back up the root of the git folder ('playful_tutorial')
+* the playful script walks up directories for as long it finds a "\_\_playful\_\_" file. In this tutorial, it goes back up the root of the git folder (\<HOME\>)
 
 * then it goes down back toward the original folder, at each step reading files in "config", "py" and "play" directories. When doing so, it creates vocabulary.
 
@@ -29,13 +27,70 @@ play is a folder for playful scripts. Any file with name ".play" will be parsed 
 
 ### when running 'playful executable' 
 
-* same as above but at the end, it reads the file ./play/tutorial1.play file, which has a "program" tree. This program is executed. You will be invited to look at this file soon.
+* same as above but at the end, playful searches for a 'program' node in any '.play' file in the 'play' directory from which 'playful execute' was called.
 
+### when running 'playful word <something>'
 
-### when runnuing 'playful display'
+*  same as for trail, but once the list of files has been generated, the playful executable searches for the 'something' word in them, and if found, display the related code and location.
 
-* When you execute this tutorial ('playful execute'), you should see in the console that a node called 'display' runs, at something close to 10Hz.
+# 'play' folders
 
-* When you called 'playful word display', you were given the information that 'display' was declared in a file 'tutorial_play.py'. The corresponding python code was also displayed
+* play folders are expected to contains exclusively '.play' files, i.e. files containing playful code. Any other file will be ignored
 
-* When you called 'playful trail' you could see that this 'tutorial_play.py' is part of the trail, i.e. the list of files used to create vocabulary. This is why playful could understand the meaning of 'display' (i.e. point to the related python code)
+# 'py' folders
+
+## Playful python
+
+'py' folders are expected to contains python code. If the python file is named '*_play.py', then it will be considered a vocabulary python file, i.e. all the python entities (classes, functions) will be considered as vocabulary that can be used in playful scripts. 
+
+## Python
+
+Python files in 'py' folders which are not named '*_play.py' (but just .py) will not be parsed by the playful executable. But the executable update the python path to makes it simpler to import the code of these files in '_play.py' files. For example, considering this folder structure:
+
+```
+a
+  -py
+  -play
+  -config
+  -__playful__
+  -b
+    -py
+       - example.py
+    -play
+    -__playful__
+```
+
+it is possible to import code from example.py via:
+
+```
+from a.b.py.example import (function name)
+```
+
+# config folder
+
+This folder may contain the following files:
+
+* on_start.py : python code that will be called at playful startup
+* on_stop.py : pytohn code that will be called at playful exit
+* resources.txt : declaration of resources, see tutorial 1
+* imports.txt : for importing playful libraries, see tutorial 10
+* globals.py : define python variables that will be available through all python code.  For example:
+
+if global.py contains:
+
+```
+A = "cheers up"
+```
+
+then writing in another python file:
+
+```
+A = playful.get_global('A')
+playful.console("A value",A)
+```
+
+would result in playful to console 'cheers up'.
+
+Note that globals can be any python code, included classes.
+
+A special global variable that the playful executable will recognize is 'PRINT_REPORT'. Setting it to "True" will result in playful to display its console.
