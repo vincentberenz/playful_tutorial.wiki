@@ -21,6 +21,10 @@ Merge requests for improvement of this tutorial are also welcomed.
 
 ![playful](http://playful.is.tuebingen.mpg.de/export/playful_english.png)
 
+# Overview
+
+To get a feeling of what Playful is, take a look at the [overview](https://github.com/vincentberenz/playful_tutorial/wiki/00.-Overview).
+
 # How-to run one of the tutorial
 
 You need a machine installed with ubuntu 64 bits (any version).
