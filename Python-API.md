@@ -14,7 +14,7 @@ This import the playful module. Note that this module does not exist in your pyt
 
 Playful leaf nodes must inherit playful.Node. Then, the following functions can be called:
 
-## playful.Node.should_pause
+## should_pause
 
 ```python
 while not self.should_pause():
@@ -23,7 +23,7 @@ while not self.should_pause():
 
 Return True if the engine considers (based on the logic encoded in the tree) that this node should be running, False otherwise
 
-## playful.Node.ask_for_resource
+## ask_for_resource
 
 ```python
 if self.ask_for_resource('resource_name'):
@@ -36,7 +36,7 @@ Informs the engine that this node desires to acquire the resource, and returns T
 * once a node asks for a resource, it asks it until it calls the function "stop_asking_for_resource" (see somewhere below) even if the resource was not granted.
 * it is not an error to ask again for a resource already asked for, and it is not an error to ask for resource already granted.
 
-## playful.Node.ask_for_resources
+## ask_for_resources
 
 ```python
 if self.ask_for_resources('resource1','resource2'):
@@ -45,7 +45,7 @@ if self.ask_for_resources('resource1','resource2'):
 
 Same as 'ask_for_resource', but allows to ask for several resources at the same time
 
-## playful.Node.release_resource
+## release_resource
 
 ```python
 self.release_resource('resource_name')
@@ -55,6 +55,116 @@ Informs the engine that this node does not use the specified resource (which is 
 
 * It is not an error to release a resource not currently granted.
 * Releasing a resource does not imply the node stops asking for the resource.
+
+## take_resource
+
+```python
+self.take_resource('resource_name')
+```
+Command the engine to attribute the resource to this node. This overwrite the logic of the playful script (i.e. the logic encoded by the tree could have decided the resource should be attributed to another node), and using this function can be considered an ugly hack.
+
+* This function may returns False, if the resource is currently being held by another node. The resource will be attributed to this node only once this other node releases the resource.
+* If two node takes a resource, a undefined behaviour occurs.
+
+## spin
+
+```python
+self.spin(10) # 10Hz
+```
+
+Can be used to set the running frequency of the node
+
+## get_scheme_id
+
+```
+targeting ball: look_at
+```
+
+```python
+position = playful.memory.get_property_value("position",scheme_id=self.get_scheme_id())
+```
+
+(see somewhere below of the documentation of playful.memory).
+
+Each target (e.g. a ball) is attributed an internal scheme_id by the playful engine. If a node targets a scheme (e.g. look_at targets a ball) then the node can get access to the scheme_id of the scheme via get_scheme_id. This can be useful to extract property values of the targeted scheme (e.g. its position). (see somewhere below for the documentation on properties)
+
+# playful.memory
+
+## set
+
+```python
+playful.memory.set(key,value=value)
+```
+
+Set a value in the memory. key is a string. value can be anything.
+
+## get_value
+
+```python
+value = playful.memory.get_value(key)
+```
+
+Returns a deep copy of the object stored in the memory. An exception is thrown if such key does not exist.
+
+## get_timeout
+
+```python
+value = playful.memory.get_timeout(key,timeout=2)
+```
+Returns the value corresponding to the key. Tries for "timeout" seconds if the value is None. Returns None after "timeout" seconds if no value is inserted in the memory under the specified key.
+
+## get_type_id
+
+```python
+scheme_ids = playful.memory.get_type_id("ball")
+```
+
+Returns a list of scheme_ids. The list is empty if no scheme of the specified type can be found in the memory.
+
+## get_scheme_type
+
+```python
+# inside a node
+scheme_id = self.get_scheme_id()
+type_id = playful.memory.get_scheme_type(scheme_id)
+```
+Return the type (e.g. "ball") of scheme corresponding to the scheme_id. None if no such scheme_id can be found in the memory
+
+## get_scheme_ids
+
+```python
+scheme_ids = playful.memory.get_scheme_ids()
+```
+
+Return the list of all scheme_id currently stored in the memory
+
+## exists
+
+```python
+exist_or_not = playful.memory.exists(scheme_id)
+```
+
+Returns True or False
+
+## delete
+
+```python
+# inside a node
+scheme_id = self.get_scheme_id()
+playful.memory.delete(scheme_id)
+```
+Delete from the memory the scheme corresponding to this scheme_id. This will trigger the shut down followed by the deletion of all playful branches and nodes that target this scheme.
+
+## delete_type
+
+```python
+playful.memory.delete_type("ball")
+```
+
+Delete from the memory all the schemes of the specified type. This will trigger the shut down followed by the deletion of all playful branches and nodes targeting schemes of this type.
+
+
+
 
 
 
