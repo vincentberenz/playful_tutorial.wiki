@@ -12,7 +12,13 @@ This import the playful module. Note that this module does not exist in your pyt
 
 # playful.Node
 
-Playful leaf nodes must inherit playful.Node. Then, the following functions can be called:
+Playful leaf nodes must inherit playful.Node. 
+
+```python
+class my_node (Playful.Node):
+```
+
+Then, the following functions can be called:
 
 ## should_pause
 
@@ -90,6 +96,8 @@ Each target (e.g. a ball) is attributed an internal scheme_id by the playful eng
 
 # playful.memory
 
+The memory can be used to exchange data between nodes and evaluations.
+
 ## set
 
 ```python
@@ -163,6 +171,68 @@ playful.memory.delete_type("ball")
 
 Delete from the memory all the schemes of the specified type. This will trigger the shut down followed by the deletion of all playful branches and nodes targeting schemes of this type.
 
+# Global
+
+Playful global variable can be used to share configuration data and python class instances between nodes and evaluations. 
+
+## declaring a global variable
+
+Just declare them using python in a "globals.py" file in a config folder:
+
+```
+|
+ - py
+|
+ - play
+|
+ - config
+     |
+      - globals.py
+|
+```
+
+For example, in globals.py:
+
+```python
+MY_CONFIG = my_config()
+```
+
+## retrieving global variables
+
+In any node or evaluation:
+
+```playful
+playful.get_global("MY_CONFIG")
+```
+
+# Console
+
+The playful console will display information in the terminal at runtime. The playful console is activated only if the global variable (see right above) "PRINT_REPORT" is True. 
+
+## console
+
+In any node or evaluation:
+
+```python
+playful.console(message_id, "this is my message")
+```
+message_id must be a string. This message_id allows to overwrite the message, e.g.
+
+```python
+playful.console(message_id, "A")
+time.sleep(3)
+playful.console(message_id,"B")
+```
+
+The console will print "A", and after 3 seconds, "A" will be replaced by "B"
+
+## unconsole
+
+```python
+playful.unconsole(message_id)
+```
+
+This will remove from the console the message corresponding to message_id.
 
 
 
