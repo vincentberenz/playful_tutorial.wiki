@@ -63,6 +63,8 @@ More information on the $PATH:
 
 # How to go through all tutorials
 
+The tutorials have been designed to cover all the functionalities playful has to offer, introduced one by one. To each tutorial corresponds an example program that can be executed.
+
 * Visit the tutorial wiki pages, they will display code and information
 * On your machine, run the playful executable for each tutorial, as explained in the section above 
 
