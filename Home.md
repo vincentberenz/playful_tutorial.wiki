@@ -25,6 +25,10 @@ Merge requests for improvement of this tutorial are also welcomed.
 
 To get a feeling of what Playful is, take a look at the [overview](https://github.com/vincentberenz/playful_tutorial/wiki/00.-Overview).
 
+# Hello world !
+
+To run the hello world program, find the readme in the "hello_world" folder  
+
 # How-to run one of the tutorial
 
 You need a machine installed with ubuntu 64 bits (any version).
