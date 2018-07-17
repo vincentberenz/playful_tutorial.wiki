@@ -216,6 +216,15 @@ playful.memory.fuse(scheme)
 
 See tutorial 6 for more information.
 
+# get_property_value
+
+To retrieve the current value of the property of a scheme:
+
+```python
+position = playful.memory.get_property_value("position",scheme_id=scheme_id)
+```
+
+
 # Global
 
 Playful global variable can be used to share configuration data and python class instances between nodes and evaluations. 
