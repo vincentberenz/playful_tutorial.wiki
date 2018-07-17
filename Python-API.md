@@ -171,6 +171,51 @@ playful.memory.delete_type("ball")
 
 Delete from the memory all the schemes of the specified type. This will trigger the shut down followed by the deletion of all playful branches and nodes targeting schemes of this type.
 
+## create
+
+Creating a new scheme:
+
+```python
+scheme = playful.create("ball",
+                        position=[0,1,0],
+                        time_stamp=time.time(),
+                        color="BLUE")
+```
+The code above assumes the type ball has been defined in a playful script:
+
+```
+ball : scheme
+position, time_stamp, color
+```
+
+and that the properties "position", "time_stamp" and "color" have been defined in python, e.g.
+
+```python
+class position(playful.Property):
+
+    def fuse(self,value):
+        self._value=value
+
+    def similarity(self,value):
+        return None
+```
+
+See tutorial 6 for more information.
+
+# fuse
+
+The scheme is pushed to the memory. The playful engine will then call the "similarity" functions of all schemes already stored in the memory, and depending on the result, will either store the scheme with a new scheme_id, or fuse the scheme (using the "fuse" functions) with an existing scheme.
+
+```python
+scheme = playful.create("ball",
+                        position=[0,1,0],
+                        time_stamp=time.time(),
+                        color="BLUE")
+playful.memory.fuse(scheme)
+```
+
+See tutorial 6 for more information.
+
 # Global
 
 Playful global variable can be used to share configuration data and python class instances between nodes and evaluations. 
