@@ -202,7 +202,7 @@ class position(playful.Property):
 
 See tutorial 6 for more information.
 
-# fuse
+## fuse
 
 The scheme is pushed to the memory. The playful engine will then call the "similarity" functions of all schemes already stored in the memory, and depending on the result, will either store the scheme with a new scheme_id, or fuse the scheme (using the "fuse" functions) with an existing scheme.
 
@@ -216,7 +216,7 @@ playful.memory.fuse(scheme)
 
 See tutorial 6 for more information.
 
-# get_property_value
+## get_property_value
 
 To retrieve the current value of the property of a scheme:
 
