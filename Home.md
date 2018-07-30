@@ -1,4 +1,4 @@
-![playful](http://playful.is.tuebingen.mpg.de/export/playful_logo.png)
+![playful](http://vincentberenz.is.tuebingen.mpg.de/export/playful_logo.png)
 
 
 # What is Playful
@@ -19,7 +19,7 @@ On the other hand, it is powerful. It supports:
 We are happy to get feedback on this tutorial via playful-support@tuebingen.mpg.de. 
 Merge requests for improvement of this tutorial are also welcomed.
 
-![playful](http://playful.is.tuebingen.mpg.de/export/playful_english.png)
+![playful](http://vincentberenz.is.tuebingen.mpg.de/export/playful_english.png)
 
 # Overview
 
@@ -82,7 +82,7 @@ Visit [https://github.com/vincentberenz/playful_turtlesim](https://github.com/vi
 
 We invite you to first try to run the tutorial9 (using the procedure described above) to get an idea where this tutorial goes. 
 
-![tutorial9](http://playful.is.tuebingen.mpg.de/export/playful_tutorial.png)
+![tutorial9](http://vincentberenz.is.tuebingen.mpg.de/export/playful_tutorial.png)
 
 You may then visit [tutorial 1](https://github.com/vincentberenz/playful_tutorial/wiki/01.-Tutorial-1)
 
