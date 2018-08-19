@@ -154,19 +154,6 @@ exist_or_not = playful.memory.exists(scheme_id)
 
 Returns True or False
 
-## get_type_id
-
-```python
-# getting scheme_id of schemes of type "ball"
-balls_scheme_ids = playful.memory.get_type_id(type_="ball")
-
-# getting all scheme_ids
-scheme_ids = playful.memory.get_type_id(type_=None)
-```
-
-Returns a list of tuples (scheme_type,scheme_id)
-
-
 ## delete
 
 ```python
