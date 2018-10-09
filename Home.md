@@ -31,7 +31,7 @@ To run the hello world program, find the readme in the "hello_world" folder
 
 # How-to run one of the tutorial
 
-You need a machine installed with ubuntu 64 bits (any version).
+You need a machine installed with ubuntu or macOS 64 bits.
 
 The tutorial consists of 10 "sub-tutorials", enumerated from tutorial1 to tutorial10. To each corresponds a playful script that can be executed.
 
