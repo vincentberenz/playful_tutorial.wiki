@@ -35,7 +35,7 @@ You must implement the execute function.
 ```python
 def execute(self):
     <your code>
-```python
+```
 
 At runtime, the playful engine will call this function to run the node
 
